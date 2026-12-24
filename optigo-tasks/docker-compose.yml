@@ -1,0 +1,23 @@
+services:
+  app_proxy:
+    environment:
+      APP_HOST: optigo-tasks_web_1
+      APP_PORT: 8080
+
+  web:
+    image: ghcr.io/jamiebradders/optigo-tasks:0.1.0@sha256:995a98f78409a93aed7f1355a8136b8098df3b16b126439340c1f220c3b59691
+    restart: on-failure
+    environment:
+      # The encryption key is made from this. Changing it would stop two-factor authentication and passkeys from working.
+      APP_SECRET_SEED: ${APP_SEED}
+      APP_URL: https://${DEVICE_DOMAIN_NAME}:${APP_PROXY_PORT}
+      # Trust only Umbrel's own gateway, not the other apps on its network.
+      TRUSTED_PROXIES: ${GATEWAY_IP}
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /data/database.sqlite
+      QUEUE_CONNECTION: sync
+      # Backs up the database to data/db/backups and updates it when a new version starts.
+      AUTORUN_ENABLED: "true"
+    volumes:
+      - ${APP_DATA_DIR}/data/db:/data
+      - ${APP_DATA_DIR}/data/files:/var/www/html/storage/app

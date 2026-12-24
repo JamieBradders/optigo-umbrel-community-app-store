@@ -1,0 +1,59 @@
+manifestVersion: 2.0
+id: optigo-tasks
+storage:
+  dataRoot: data
+environment:
+  - name: APP_URL
+    services:
+      - web
+    note: >-
+      The full address you open OptiGo Tasks at, such as https://tasks.example.com. Only change this if you use another address, such as a tunnel. Passkeys only work at this address, and changing it stops existing passkeys from working.
+category: files
+name: OptiGo Tasks
+version: "0.1.0"
+tagline: Plan and track work on your own server
+icon: https://raw.githubusercontent.com/JamieBradders/optigo-umbrel-community-app-store/master/optigo-tasks/icon.svg
+description: >-
+  OptiGo Tasks is a lightweight project manager for one person or a small team. Create a Project, add Tasks and move them across a board from Backlog to Done. Everything stays on your Umbrel.
+
+
+  **Getting started**
+
+
+  Open the app and create your account straight away. Only the first person can sign up freely. After that, people join through an Invitation to a Project. They also need to get past Umbrel's login, which you can turn off for this app in its settings on Umbrel.
+
+
+  Your browser shows a certificate warning the first time you open the app. This is expected, and you can continue past it. The app opens over HTTPS because browsers only allow passkeys on a secure connection. Passkeys may also need Umbrel's certificate installed on your device, so use a password if they don't work.
+
+
+  **Email is not supported yet.** The app cannot send Invitations or password reset links. A Project's Owner can copy an Invitation's link and send it themselves. Keep your password somewhere safe, because you cannot reset it by email.
+
+
+  **Features**
+
+
+  - Organise Tasks on a board, with Assignees and coloured Categories
+
+  - Write descriptions and Comments with formatting, images and Mentions
+
+  - Invite people to the Projects they need
+
+  - Protect your account with two-factor authentication or a passkey
+releaseNotes: ""
+
+developer: Jamie Bradley
+website: https://github.com/JamieBradders/optigo-project-manager
+dependencies: []
+repo: https://github.com/JamieBradders/optigo-project-manager
+support: https://github.com/JamieBradders/optigo-project-manager/issues
+
+port: 8462
+gallery: []
+path: ""
+requiresHttps: true
+
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: Jamie Bradley
+submission: https://github.com/JamieBradders/optigo-project-manager
