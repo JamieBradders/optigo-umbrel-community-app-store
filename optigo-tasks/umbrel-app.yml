@@ -35,7 +35,7 @@ environment:
       The address emails come from, which your provider must let you send from.
 category: files
 name: OptiGo Tasks
-version: "0.2.0"
+version: "0.2.1"
 tagline: Plan and track work on your own server
 icon: https://raw.githubusercontent.com/JamieBradders/optigo-umbrel-community-app-store/master/optigo-tasks/icon.svg
 description: >-
@@ -51,7 +51,7 @@ description: >-
   Your browser shows a certificate warning the first time you open the app. This is expected, and you can continue past it. The app opens over HTTPS because browsers only allow passkeys on a secure connection. Passkeys may also need Umbrel's certificate installed on your device, so use a password if they don't work.
 
 
-  **Email is optional.** To send Invitations and password reset links, add your email provider's SMTP details in the app's settings on Umbrel. Without email, a Project's Owner can copy an Invitation's link and send it themselves, but forgotten passwords can't be reset by email.
+  **Email is optional.** To send Invitations and password reset links, add your email provider's SMTP details in the app's settings on Umbrel. Without email, a Project's Owner can copy an Invitation's link and send it themselves, and you can help someone who forgets their password from the app's terminal on Umbrel. The steps are at https://github.com/JamieBradders/optigo-project-manager#help-someone-who-is-locked-out.
 
 
   **Features**
@@ -65,7 +65,19 @@ description: >-
 
   - Protect your account with two-factor authentication or a passkey
 releaseNotes: >-
-  You can now send Invitations and password reset links by email. Add your email provider's SMTP details in the app's settings on Umbrel, then send a test email from Account settings > Profile.
+  You can now help someone who is locked out, even without email. Run a command in the app's terminal on Umbrel to make a one-time link for choosing a new password. It can also turn off two-factor authentication for someone who has lost their device. The steps are at https://github.com/JamieBradders/optigo-project-manager#help-someone-who-is-locked-out.
+
+
+  This version also:
+
+
+  - Prevents errors and lost changes when several people update Tasks at the same time
+
+  - Makes sure only one person can claim a new install
+
+  - Limits how quickly Invitations can be sent, images uploaded and accounts created from an Invitation
+
+  - Uses the name OptiGo Tasks in page titles, emails and authenticator apps
 
 developer: Jamie Bradley
 website: https://github.com/JamieBradders/optigo-project-manager
