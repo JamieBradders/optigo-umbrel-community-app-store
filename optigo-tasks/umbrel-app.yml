@@ -35,7 +35,7 @@ environment:
       The address emails come from, which your provider must let you send from.
 category: files
 name: OptiGo Tasks
-version: "0.2.1"
+version: "0.2.2"
 tagline: Plan and track work on your own server
 icon: https://raw.githubusercontent.com/JamieBradders/optigo-umbrel-community-app-store/master/optigo-tasks/icon.svg
 description: >-
@@ -65,19 +65,19 @@ description: >-
 
   - Protect your account with two-factor authentication or a passkey
 releaseNotes: >-
-  You can now help someone who is locked out, even without email. Run a command in the app's terminal on Umbrel to make a one-time link for choosing a new password. It can also turn off two-factor authentication for someone who has lost their device. The steps are at https://github.com/JamieBradders/optigo-project-manager#help-someone-who-is-locked-out.
+  It's now harder to lose changes to a Task's description. Pressing Esc while editing keeps them as a draft for as long as the Task is open, and closing the Task asks whether to save or discard them.
 
 
   This version also:
 
 
-  - Prevents errors and lost changes when several people update Tasks at the same time
+  - Warns you if someone else has changed the description since you started your draft
 
-  - Makes sure only one person can claim a new install
+  - Saves a description with ⌘+Enter or Ctrl+Enter
 
-  - Limits how quickly Invitations can be sent, images uploaded and accounts created from an Invitation
+  - Shows which version you're running, on the new About page in settings
 
-  - Uses the name OptiGo Tasks in page titles, emails and authenticator apps
+  - Stops ⌘+B and Ctrl+B from showing or hiding the sidebar when you make text bold
 
 developer: Jamie Bradley
 website: https://github.com/JamieBradders/optigo-project-manager

@@ -5,7 +5,7 @@ services:
       APP_PORT: 8080
 
   web:
-    image: ghcr.io/jamiebradders/optigo-tasks:0.2.1@sha256:008cb4159ae91cf9c2d8d15eab21695e32546010daf83d50909a23eefa5e235e
+    image: ghcr.io/jamiebradders/optigo-tasks:0.2.2@sha256:81418751a1c0e17472d6ce0e4c45380f47a477fe9b68e6b5f6b30c6a97d2d754
     restart: on-failure
     environment:
       # The encryption key is made from this. Changing it would stop two-factor authentication and passkeys from working.
